@@ -1,0 +1,4 @@
+interface:
+  display_name: "WeRead Screensaver Cards"
+  short_description: "Turn WeRead notes into 16:9 knowledge-card screensavers."
+  default_prompt: "Turn my WeRead highlighted notes and thoughts into individual 16:9 desktop screensaver knowledge cards."

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+weread_screensaver_run/
+gpt_image*_screensavers/
+weread_note_screensavers/
+selected_notes.*
+image_prompts.md
+*.csv
+*.tsv
+*.jsonl
+
+*.log
+*.err
